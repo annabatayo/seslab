@@ -7,7 +7,7 @@ first_name: Wenyuan
 last_name: Hua
 
 # Is this the primary user of the site?
-superuser: true
+superuser: false
 
 # Role/position
 #role: PhD Candidate
@@ -75,7 +75,7 @@ highlight_name: true
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - PhD Candidates
+  - Alumni
 ---
 
-Wenyuan Hua is a PhD candidate in the Environmental Economics and Natural Resources Group, supervised by Xueqin Zhu and Anna Lou Abatayo. His focus is empirical microeconomics that integrates economic theory with empirical evidence by using rigorous econometric analysis to study policy-relevant questions. His current research is centered on empirically evaluating the impact of sanitation facility adoption across rural China.
+Wenyuan Hua completed his PhD in the Environmental Economics and Natural Resources Group at Wageningen University, supervised by Xueqin Zhu and Anna Lou Abatayo. His focus is empirical microeconomics that integrates economic theory with empirical evidence by using rigorous econometric analysis to study policy-relevant questions. His dissertation focused on empirically evaluating the impact of sanitation facility adoption across rural China.
