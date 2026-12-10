@@ -9,7 +9,7 @@ image:
   preview_only: false
   caption: "Illustration: Anna Lou Abatayo"
 
-date: 2026-12-010
+date: 2026-12-10
 
 tags:
 - Behavior in the Commons
