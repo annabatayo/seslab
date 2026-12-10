@@ -3,7 +3,13 @@ title: 'MARLIN: Winners and Losers of Marine Conservation in the Coral Triangle'
 
 summary: MARLIN is an ERC Consolidator Grant project investigating who gains and who loses when marine protected areas are established in Indonesia and the Philippines.
 
-date: 2026-12-01
+image:
+  filename: featured.jpg
+  focal_point: Smart
+  preview_only: false
+  caption: "Illustration: Anna Lou Abatayo"
+
+date: 2026-12-010
 
 tags:
 - Behavior in the Commons
