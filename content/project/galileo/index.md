@@ -1,5 +1,5 @@
 ---
-title: Strengthening Rural Livelihoods and Resilience to Climate Change in Africa (GALILEO)
+title: 'GALILEO: Strengthening Rural Livelihoods and Resilience to Climate Change in Africa'
 
 summary: GALILEO is a Horizon Europe project advancing climate-resilient agroforestry to strengthen rural livelihoods and biodiversity across Sub-Saharan Africa.
 

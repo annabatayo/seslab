@@ -19,7 +19,7 @@
   .people-dissertation { margin-top: .9rem; }
   .people-dissertation a { display: inline-block; text-decoration: none; }
   .people-dissertation img {
-    display: block; margin: 0 auto; width: 120px; height: auto;
+    display: block; margin: 0 auto; width: 120px; height: 170px; object-fit: cover;
     border-radius: 4px; box-shadow: 0 4px 14px rgba(0,0,0,.18);
     transition: transform 150ms ease-in-out, box-shadow 150ms ease-in-out;
   }
@@ -120,8 +120,9 @@
                 <div class="people-dissertation">
                   <a href="{{ $d.RelPermalink }}" title="{{ $d.Title }}">
                     {{ with $cover }}
-                      {{ $img := .Resize "240x" }}
-                      <img src="{{ $img.RelPermalink }}" width="{{ div $img.Width 2 }}" height="{{ div $img.Height 2 }}" loading="lazy" alt="Dissertation cover: {{ $d.Title }}">
+                      {{/* Crop every cover to the same A4-like shape so they all display at 120x170. */}}
+                      {{ $img := .Fill "240x340 Center" }}
+                      <img src="{{ $img.RelPermalink }}" width="120" height="170" loading="lazy" alt="Dissertation cover: {{ $d.Title }}">
                     {{ end }}
                     <span class="people-dissertation-caption">PhD dissertation, {{ $d.Date.Format "2006" }}</span>
                   </a>

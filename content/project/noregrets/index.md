@@ -1,5 +1,5 @@
 ---
-title: North Sea Renewable Energy (NO-REGRETS)
+title: 'NO-REGRETS: North Sea Renewable Energy'
 
 summary: NO-REGRETS is an NWO funded project investigating the ecological and socio-economic trade-offs of offshore wind expansion to support sustainable North Sea policy
 
